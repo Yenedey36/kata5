@@ -9,6 +9,7 @@ target/
 .class
 .war
 .log
+target/
 ### IntelliJ IDEA ###
 .idea/modules.xml
 .idea/jarRepositories.xml
